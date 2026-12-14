@@ -6,7 +6,7 @@ while (true)
     Console.WriteLine("\nSanta's List\n1. View all names including status\n2. Add a name (either naughty or nice)\n3. Exit");
     Console.Write("Choose an option: ");
     var choice = Console.ReadLine();
-    if (!Console.IsOutputRedirected) Console.Clear();
+    Console.Clear();
     if (choice is null or "3")
     {
         Console.WriteLine("Goodbye!");
@@ -35,7 +35,7 @@ while (true)
                     Console.WriteLine("Please enter naughty or nice.");
                     Console.Write("Press Enter to return to the menu...");
                     if (Console.ReadLine() is null) return;
-                    if (!Console.IsOutputRedirected) Console.Clear();
+                    Console.Clear();
                     continue;
             }
             try
